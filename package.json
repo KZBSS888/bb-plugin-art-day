@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-art-day",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "engines": {
     "bb": ">=0.6.157",
@@ -50,7 +50,8 @@
     "dist",
     "starry-night.png",
     "i18n.mjs",
-    "localization.mjs"
+    "localization.mjs",
+    "diversity.mjs"
   ],
   "scripts": {
     "test": "node --test *.test.mjs",

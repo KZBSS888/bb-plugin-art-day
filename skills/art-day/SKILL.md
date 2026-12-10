@@ -33,3 +33,6 @@ external messages, permission changes, or modification of BB settings.
 Publish only through `/publish`, then verify `/brief`. The server stores only
 the current full card and favorites, plus compact history and ART-TASTE.md.
 The agent provider can retain its own task transcript under normal BB settings.
+
+## Balanced diversity (required)
+Use only Wikimedia Commons. An artist may return only after 14 museum days. Never show more than two consecutive works of the same movement. Read recent history before searching; exclude recent artists even when highly rated. Prefer similar colors, mood, subjects and technique by DIFFERENT artists. Keep exploration. Use canonical artist names from Commons, recognize translated aliases, and verify movement from source metadata (do not invent it). Include movement in tags; where supported also provide the movement field. If no eligible fresh result is found, search another theme; never bypass diversity or relabel the old date. Current-day cards and favorites stay unchanged.
